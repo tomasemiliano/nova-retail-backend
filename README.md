@@ -7,7 +7,7 @@ API REST construida con **FastAPI** que expone las métricas clave del negocio D
 - Docker instalado
 - Un archivo `credentials.json` de una cuenta de servicio de Google Cloud con permisos de lectura sobre el proyecto BigQuery correspondiente.
 
-## ▶️ Cómo levantar el contenedor
+## Cómo levantar el contenedor
 
 ### 1. Construir la imagen
 
@@ -45,7 +45,7 @@ docker run -d `
 curl http://localhost:8000/health
 ```
 
-## 📡 Endpoints disponibles
+## Endpoints disponibles
 
 | Método | Ruta | Descripción |
 |--------|------|-------------|
@@ -55,7 +55,7 @@ curl http://localhost:8000/health
 
 La documentación interactiva completa está en: [http://localhost:8000/docs](http://localhost:8000/docs)
 
-## 🔐 Seguridad de credenciales
+## Seguridad de credenciales
 
 Las credenciales de Google Cloud **nunca se incluyen en la imagen Docker**. Se inyectan en tiempo de ejecución mediante:
 
