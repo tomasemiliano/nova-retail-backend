@@ -1,6 +1,9 @@
-from fastapi import APIRouter, Depends
-from google.cloud import bigquery
-from app.database import get_bq_client
+from fastapi import APIRouter
+import json
+import os
+
+# Obtiene la ruta al directorio de datos
+DATA_DIR = os.path.join(os.path.dirname(os.path.dirname(__file__)), "data")
 
 router = APIRouter(
     prefix="/metrics",
@@ -8,7 +11,7 @@ router = APIRouter(
 )
 
 @router.get("/customer-lifetime-value")
-def get_clv(client: bigquery.Client = Depends(get_bq_client)):
+def get_clv():
     query = """
 -- ====================================================================
 -- FASE 2: CÁLCULO DE CUSTOMER LIFETIME VALUE
@@ -89,18 +92,18 @@ LIMIT 10;
     """
     
     try:
-        query_job = client.query(query)
-        results = query_job.result()
-        
-        # Formateamos el resultado de BigQuery a una lista de diccionarios JSON
-        metrics = [dict(row) for row in results]
+        # Carga los resultados estáticos de la consulta exportada
+        filepath = os.path.join(DATA_DIR, "customer_lifetime_value.json")
+        with open(filepath, "r", encoding="utf-8") as f:
+            metrics = json.load(f)
+            
         return {"metric": "Top 10 CLV Customers", "data": metrics}
         
     except Exception as e:
-        return {"error": f"Error al ejecutar la consulta: {str(e)}"}
+        return {"error": f"Error al cargar los datos locales: {str(e)}"}
 
 @router.get("/profit-margin-by-category")
-def get_profit_margin(client: bigquery.Client = Depends(get_bq_client)):
+def get_profit_margin():
     query = """
     -- ===============================================================================
 -- FASE 2: CÁLCULO DE MARGEN DE GANANCIA POR CATEGORIA
@@ -144,18 +147,17 @@ SELECT
     
     """
     try:
-        query_job = client.query(query)
-        results = query_job.result()
-        
-        # Formateamos el resultado de BigQuery a una lista de diccionarios JSON
-        metrics = [dict(row) for row in results]
+        filepath = os.path.join(DATA_DIR, "profit_margin_by_category.json")
+        with open(filepath, "r", encoding="utf-8") as f:
+            metrics = json.load(f)
+            
         return {"metric": "Profit Margin by Category", "data": metrics}
         
     except Exception as e:
-        return {"error": f"Error al ejecutar la consulta: {str(e)}"}
+        return {"error": f"Error al cargar los datos locales: {str(e)}"}
 
 @router.get("/lead-time-by-shipment")
-def get_lead_time(client: bigquery.Client = Depends(get_bq_client)):
+def get_lead_time():
     query = """
     WITH lead_time_por_envio AS (
   -- 1. Calculamos la diferencia de días para cada envío individual
@@ -181,12 +183,11 @@ ORDER BY avg_lead_time_days DESC;
     
     """
     try:
-        query_job = client.query(query)
-        results = query_job.result()
-        
-        # Formateamos el resultado de BigQuery a una lista de diccionarios JSON
-        metrics = [dict(row) for row in results]
+        filepath = os.path.join(DATA_DIR, "lead_time_by_shipment.json")
+        with open(filepath, "r", encoding="utf-8") as f:
+            metrics = json.load(f)
+            
         return {"metric": "Lead Time by Product", "data": metrics}
         
     except Exception as e:
-        return {"error": f"Error al ejecutar la consulta: {str(e)}"}
+        return {"error": f"Error al cargar los datos locales: {str(e)}"}

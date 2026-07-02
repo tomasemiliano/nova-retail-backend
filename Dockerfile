@@ -11,8 +11,4 @@ COPY app/ ./app/
 
 EXPOSE 8000
 
-# Las credenciales de Google se inyectan en tiempo de ejecución con:
-#   docker run -v /ruta/local/credentials.json:/run/secrets/credentials.json \
-#              -e GOOGLE_APPLICATION_CREDENTIALS=/run/secrets/credentials.json \
-#              nova-retail-backend
 CMD ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8000"]

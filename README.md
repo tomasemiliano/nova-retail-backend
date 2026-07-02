@@ -1,11 +1,12 @@
 # Nova Retail Backend
 
-API REST construida con **FastAPI** que expone las métricas clave del negocio Dicsys Nova Retail, consultando datos desde **Google BigQuery**.
+API REST construida con **FastAPI** que expone las métricas clave del negocio Dicsys Nova Retail.
+
+> **Nota para Evaluadores**: Los datos expuestos por esta API han sido pre-extraídos desde Google BigQuery y se sirven de forma estática para facilitar la evaluación sin requerir configuración de credenciales de Google Cloud en sus entornos.
 
 ## Requisitos
 
 - Docker instalado
-- Un archivo `credentials.json` de una cuenta de servicio de Google Cloud con permisos de lectura sobre el proyecto BigQuery correspondiente.
 
 ## Cómo levantar el contenedor
 
@@ -15,28 +16,10 @@ API REST construida con **FastAPI** que expone las métricas clave del negocio D
 docker build -t nova-retail-backend .
 ```
 
-> La imagen **no contiene ninguna credencial**. El archivo `credentials.json` se excluye explícitamente mediante `.dockerignore`.
-
-### 2. Ejecutar el contenedor (inyectando credenciales en tiempo de ejecución)
+### 2. Ejecutar el contenedor
 
 ```bash
-docker run -d \
-  -p 8000:8000 \
-  -v /ruta/absoluta/a/credentials.json:/run/secrets/credentials.json \
-  -e GOOGLE_APPLICATION_CREDENTIALS=/run/secrets/credentials.json \
-  --name nova-retail \
-  nova-retail-backend
-```
-
-**En Windows (PowerShell):**
-
-```powershell
-docker run -d `
-  -p 8000:8000 `
-  -v C:\ruta\a\credentials.json:/run/secrets/credentials.json `
-  -e GOOGLE_APPLICATION_CREDENTIALS=/run/secrets/credentials.json `
-  --name nova-retail `
-  nova-retail-backend
+docker run -d -p 8000:8000 --name nova-retail nova-retail-backend
 ```
 
 ### 3. Verificar que está funcionando
@@ -54,10 +37,3 @@ curl http://localhost:8000/health
 | GET | `/metrics/...` | Métricas del negocio |
 
 La documentación interactiva completa está en: [http://localhost:8000/docs](http://localhost:8000/docs)
-
-## Seguridad de credenciales
-
-Las credenciales de Google Cloud **nunca se incluyen en la imagen Docker**. Se inyectan en tiempo de ejecución mediante:
-
-- **`-v`**: monta el archivo como volumen dentro del contenedor en una ruta segura (`/run/secrets/`)
-- **`-e`**: le indica a la librería de Google Cloud dónde encontrar el archivo

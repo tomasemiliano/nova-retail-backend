@@ -1,0 +1,62 @@
+[
+  {
+    "cohorte_mes_registro": "2025-01",
+    "tamanio_cohorte": 4,
+    "tasa_retencion_mes_1_pct": 0.0,
+    "tasa_retencion_mes_2_pct": 0.0
+  },
+  {
+    "cohorte_mes_registro": "2024-12",
+    "tamanio_cohorte": 25,
+    "tasa_retencion_mes_1_pct": 24.0,
+    "tasa_retencion_mes_2_pct": 0.0
+  },
+  {
+    "cohorte_mes_registro": "2024-11",
+    "tamanio_cohorte": 12,
+    "tasa_retencion_mes_1_pct": 58.33,
+    "tasa_retencion_mes_2_pct": 41.67
+  },
+  {
+    "cohorte_mes_registro": "2024-10",
+    "tamanio_cohorte": 23,
+    "tasa_retencion_mes_1_pct": 43.48,
+    "tasa_retencion_mes_2_pct": 47.83
+  },
+  {
+    "cohorte_mes_registro": "2024-09",
+    "tamanio_cohorte": 13,
+    "tasa_retencion_mes_1_pct": 38.46,
+    "tasa_retencion_mes_2_pct": 30.77
+  },
+  {
+    "cohorte_mes_registro": "2024-08",
+    "tamanio_cohorte": 19,
+    "tasa_retencion_mes_1_pct": 42.11,
+    "tasa_retencion_mes_2_pct": 21.05
+  },
+  {
+    "cohorte_mes_registro": "2024-07",
+    "tamanio_cohorte": 16,
+    "tasa_retencion_mes_1_pct": 31.25,
+    "tasa_retencion_mes_2_pct": 43.75
+  },
+  {
+    "cohorte_mes_registro": "2024-06",
+    "tamanio_cohorte": 9,
+    "tasa_retencion_mes_1_pct": 66.67,
+    "tasa_retencion_mes_2_pct": 33.33
+  },
+  {
+    "cohorte_mes_registro": "2024-05",
+    "tamanio_cohorte": 15,
+    "tasa_retencion_mes_1_pct": 20.0,
+    "tasa_retencion_mes_2_pct": 33.33
+  },
+  {
+    "cohorte_mes_registro": "2024-04",
+    "tamanio_cohorte": 12,
+    "tasa_retencion_mes_1_pct": 41.67,
+    "tasa_retencion_mes_2_pct": 16.67
+  }
+]

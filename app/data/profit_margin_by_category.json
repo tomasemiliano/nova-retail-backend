@@ -1,0 +1,26 @@
+[
+  {
+    "category": "Home",
+    "margen_porc": 35.17
+  },
+  {
+    "category": "Grocery",
+    "margen_porc": 34.46
+  },
+  {
+    "category": "Sports",
+    "margen_porc": 34.29
+  },
+  {
+    "category": "Electronics",
+    "margen_porc": 32.58
+  },
+  {
+    "category": "Beauty",
+    "margen_porc": 32.56
+  },
+  {
+    "category": "Fashion",
+    "margen_porc": 31.98
+  }
+]

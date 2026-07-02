@@ -1,0 +1,122 @@
+[
+  {
+    "transportista": "OCA",
+    "region_entrega": "INTERIOR AR",
+    "total_envios": 509,
+    "avg_lead_time_days": 4.74
+  },
+  {
+    "transportista": "ANDREANI",
+    "region_entrega": "INTERIOR AR",
+    "total_envios": 436,
+    "avg_lead_time_days": 4.67
+  },
+  {
+    "transportista": "OCA",
+    "region_entrega": "URUGUAY",
+    "total_envios": 121,
+    "avg_lead_time_days": 4.67
+  },
+  {
+    "transportista": "OCA",
+    "region_entrega": "AMBA",
+    "total_envios": 729,
+    "avg_lead_time_days": 4.65
+  },
+  {
+    "transportista": "ANDREANI",
+    "region_entrega": "CHILE",
+    "total_envios": 100,
+    "avg_lead_time_days": 4.64
+  },
+  {
+    "transportista": "CORREO ARGENTINO",
+    "region_entrega": "URUGUAY",
+    "total_envios": 114,
+    "avg_lead_time_days": 4.61
+  },
+  {
+    "transportista": "CORREO ARGENTINO",
+    "region_entrega": "AMBA",
+    "total_envios": 776,
+    "avg_lead_time_days": 4.58
+  },
+  {
+    "transportista": "DHL",
+    "region_entrega": "AMBA",
+    "total_envios": 713,
+    "avg_lead_time_days": 4.55
+  },
+  {
+    "transportista": "FEDEX",
+    "region_entrega": "AMBA",
+    "total_envios": 677,
+    "avg_lead_time_days": 4.55
+  },
+  {
+    "transportista": "FEDEX",
+    "region_entrega": "CHILE",
+    "total_envios": 99,
+    "avg_lead_time_days": 4.51
+  },
+  {
+    "transportista": "CORREO ARGENTINO",
+    "region_entrega": "INTERIOR AR",
+    "total_envios": 423,
+    "avg_lead_time_days": 4.49
+  },
+  {
+    "transportista": "ANDREANI",
+    "region_entrega": "AMBA",
+    "total_envios": 719,
+    "avg_lead_time_days": 4.47
+  },
+  {
+    "transportista": "FEDEX",
+    "region_entrega": "INTERIOR AR",
+    "total_envios": 479,
+    "avg_lead_time_days": 4.47
+  },
+  {
+    "transportista": "DHL",
+    "region_entrega": "CHILE",
+    "total_envios": 107,
+    "avg_lead_time_days": 4.45
+  },
+  {
+    "transportista": "ANDREANI",
+    "region_entrega": "URUGUAY",
+    "total_envios": 101,
+    "avg_lead_time_days": 4.44
+  },
+  {
+    "transportista": "DHL",
+    "region_entrega": "URUGUAY",
+    "total_envios": 124,
+    "avg_lead_time_days": 4.44
+  },
+  {
+    "transportista": "FEDEX",
+    "region_entrega": "URUGUAY",
+    "total_envios": 123,
+    "avg_lead_time_days": 4.37
+  },
+  {
+    "transportista": "DHL",
+    "region_entrega": "INTERIOR AR",
+    "total_envios": 466,
+    "avg_lead_time_days": 4.36
+  },
+  {
+    "transportista": "OCA",
+    "region_entrega": "CHILE",
+    "total_envios": 86,
+    "avg_lead_time_days": 4.28
+  },
+  {
+    "transportista": "CORREO ARGENTINO",
+    "region_entrega": "CHILE",
+    "total_envios": 98,
+    "avg_lead_time_days": 4.06
+  }
+]
